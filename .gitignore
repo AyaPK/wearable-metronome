@@ -1,0 +1,82 @@
+# ==========================
+# Tizen Studio / Galaxy Wearable Project .gitignore
+# ==========================
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs / Editors
+.idea/
+.vscode/
+*.iml
+
+# Eclipse / Tizen Studio metadata
+.settings/
+.metadata/
+.externalToolBuilders/
+.project
+.cproject
+
+# Build outputs (native, web, .NET)
+bin/
+obj/
+Debug/
+Release/
+build/
+.build/
+.buildResult/
+dist/
+lib/
+
+# Compilation artifacts
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.pdb
+*.log
+
+# Tizen packages
+*.wgt
+*.tpk
+*.rpm
+
+# Tizen signing / security artifacts (keep secrets out of VCS)
+.sign/
+sign/
+*.p12
+*.pem
+*.crt
+*.key
+.signature*
+.author-signature.xml
+author-signature.xml
+profiles.xml
+
+# .NET / Visual Studio (if using Tizen .NET)
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.csproj.user
+.nuget/
+packages/
+*.nupkg
+
+# Web tooling (if using TAU / web project)
+node_modules/
+.cache/
+coverage/
+*.map
+
+# Environment files
+.env
+.env.*
+
+# Misc
+*.swp
+*.tmp
+~$*
